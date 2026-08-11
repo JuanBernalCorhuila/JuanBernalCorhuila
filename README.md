@@ -1,3 +1,9 @@
+<!--
+CONFIG
+FULL_NAME: Juan Camilo Bernal Gordillo
+GITHUB_USER: JuanBernalCorhuila
+-->
+
 ## Hi there 👋
 
 <!--
